@@ -49,6 +49,11 @@ dotnet publish src\PedalCurves.App\PedalCurves.App.csproj -c Release -r win-x64 
 MIT, see [LICENSE](LICENSE). Contains portions of **Racing Hub** (MIT, © Sava); see
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
+## Screenshot
+
+<img width="1265" height="813" alt="{8648190B-A3D7-4353-8045-E5366F515786}" src="https://github.com/user-attachments/assets/2d902e28-b6ae-4498-95ce-d6bbda3b98a9" />
+
+
 ## Em português
 
 App independente que aplica **curva de resposta no acelerador e no freio**, para qualquer hardware: lê os pedais de qualquer
