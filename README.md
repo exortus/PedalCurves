@@ -30,11 +30,6 @@ Open the game's controls page **while Pedal Curves output is stopped**, then ass
 *vJoy Feeder* (start from 0 %), so the game picks the vJoy axis and not the physical pedal. Clear old bindings first. Then start
 the output again. If the game keeps grabbing the physical pedal, hide that device with HidHide (allow `PedalCurves.exe`).
 
-## Already used the "Pedal curves" page of Racing Hub?
-
-On first start your profile is copied from `%LOCALAPPDATA%\RacingHub\axis-curves\profile.json` (only if no Pedal Curves profile
-exists yet; nothing is deleted). Do not run both programs with output on at the same time: both write to vJoy device 1.
-
 ## Data locations
 
 * Profile (calibration, curves, saved curves): `%LOCALAPPDATA%\PedalCurves\profile.json`
