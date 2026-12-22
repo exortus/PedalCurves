@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" />
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AxisCurves_AutoStart" xml:space="preserve"><value>Iniciar a saída automaticamente ao abrir o aplicativo</value></data>
+  <data name="AxisCurves_Axis" xml:space="preserve"><value>Eixo</value></data>
+  <data name="AxisCurves_Brake" xml:space="preserve"><value>FREIO</value></data>
+  <data name="AxisCurves_DeadzoneHigh" xml:space="preserve"><value>Zona morta final</value></data>
+  <data name="AxisCurves_DeadzoneLow" xml:space="preserve"><value>Zona morta inicial</value></data>
+  <data name="AxisCurves_DefaultCurveName" xml:space="preserve"><value>Minha curva {0}</value></data>
+  <data name="AxisCurves_DeletePreset" xml:space="preserve"><value>Excluir a curva salva selecionada</value></data>
+  <data name="AxisCurves_Device" xml:space="preserve"><value>Dispositivo</value></data>
+  <data name="AxisCurves_Enabled" xml:space="preserve"><value>Ativado</value></data>
+  <data name="AxisCurves_Intro" xml:space="preserve"><value>Os pedais de qualquer controle de jogo (entrada analógica da base do volante, pedaleira com Arduino ou STM32, etc.) são lidos aqui, moldados por uma curva e enviados ao jogo pelo joystick virtual vJoy. No jogo, atribua os eixos do vJoy em vez dos eixos originais dos pedais.</value></data>
+  <data name="AxisCurves_Invert" xml:space="preserve"><value>Inverter</value></data>
+  <data name="AxisCurves_NoDevice" xml:space="preserve"><value>- escolha um dispositivo -</value></data>
+  <data name="AxisCurves_OutputAxis" xml:space="preserve"><value>Eixo vJoy</value></data>
+  <data name="AxisCurves_Output_Busy" xml:space="preserve"><value>O dispositivo vJoy {0} está sendo usado por outro programa.</value></data>
+  <data name="AxisCurves_Output_DriverMissing" xml:space="preserve"><value>Driver do vJoy não encontrado. Instale o vJoy 2.1.9.1 e reinicie este aplicativo.</value></data>
+  <data name="AxisCurves_Output_Failed" xml:space="preserve"><value>Não foi possível iniciar a saída para o vJoy.</value></data>
+  <data name="AxisCurves_Output_NotConfigured" xml:space="preserve"><value>O dispositivo vJoy {0} não está configurado. Ative-o no configurador do vJoy com os eixos necessários.</value></data>
+  <data name="AxisCurves_Output_Off" xml:space="preserve"><value>Saída desligada</value></data>
+  <data name="AxisCurves_Output_On" xml:space="preserve"><value>Enviando para o dispositivo vJoy {0}</value></data>
+  <data name="AxisCurves_Preset_linear" xml:space="preserve"><value>Linear</value></data>
+  <data name="AxisCurves_Preset_progressive" xml:space="preserve"><value>Progressiva</value></data>
+  <data name="AxisCurves_Preset_scurve" xml:space="preserve"><value>Curva em S</value></data>
+  <data name="AxisCurves_Preset_sharp" xml:space="preserve"><value>Agressiva</value></data>
+  <data name="AxisCurves_Preset_soft" xml:space="preserve"><value>Suave</value></data>
+  <data name="AxisCurves_Preset_threshold" xml:space="preserve"><value>Início forte</value></data>
+  <data name="AxisCurves_Pressed" xml:space="preserve"><value>Pisado</value></data>
+  <data name="AxisCurves_Raw" xml:space="preserve"><value>Bruto</value></data>
+  <data name="AxisCurves_Released" xml:space="preserve"><value>Solto</value></data>
+  <data name="AxisCurves_ResetCurve" xml:space="preserve"><value>Redefinir curva</value></data>
+  <data name="AxisCurves_SavePreset" xml:space="preserve"><value>Salvar</value></data>
+  <data name="AxisCurves_SavedCurves" xml:space="preserve"><value>Minhas curvas</value></data>
+  <data name="AxisCurves_SetPressed" xml:space="preserve"><value>Definir pisado</value></data>
+  <data name="AxisCurves_SetReleased" xml:space="preserve"><value>Definir solto</value></data>
+  <data name="AxisCurves_StartOutput" xml:space="preserve"><value>Iniciar saída</value></data>
+  <data name="AxisCurves_Status_Active" xml:space="preserve"><value>Recebendo sinal</value></data>
+  <data name="AxisCurves_Status_AxisMissing" xml:space="preserve"><value>O dispositivo não informa este eixo</value></data>
+  <data name="AxisCurves_Status_DeviceMissing" xml:space="preserve"><value>Dispositivo não conectado</value></data>
+  <data name="AxisCurves_Status_Disabled" xml:space="preserve"><value>Desativado</value></data>
+  <data name="AxisCurves_Status_NoSource" xml:space="preserve"><value>Escolha um dispositivo e um eixo</value></data>
+  <data name="AxisCurves_Status_Stopped" xml:space="preserve"><value>Parado</value></data>
+  <data name="AxisCurves_StopOutput" xml:space="preserve"><value>Parar saída</value></data>
+  <data name="AxisCurves_Throttle" xml:space="preserve"><value>ACELERADOR</value></data>
+  <data name="AxisCurves_VJoyDevice" xml:space="preserve"><value>Dispositivo vJoy</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Dialog_AxisCurve_NameInvalid" xml:space="preserve"><value>Informe um nome de até 40 caracteres.</value></data>
+  <data name="Dialog_AxisCurve_NameLabel" xml:space="preserve"><value>Nome da curva</value></data>
+  <data name="Dialog_AxisCurve_NameTitle" xml:space="preserve"><value>Salvar curva</value></data>
+  <data name="Dialog_AxisCurve_SaveAction" xml:space="preserve"><value>Salvar</value></data>
+  <data name="Shell_Language" xml:space="preserve"><value>Idioma</value></data>
+</root>

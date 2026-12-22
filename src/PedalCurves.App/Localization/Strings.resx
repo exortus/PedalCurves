@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" />
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AxisCurves_AutoStart" xml:space="preserve"><value>Start output automatically when the app opens</value></data>
+  <data name="AxisCurves_Axis" xml:space="preserve"><value>Axis</value></data>
+  <data name="AxisCurves_Brake" xml:space="preserve"><value>BRAKE</value></data>
+  <data name="AxisCurves_DeadzoneHigh" xml:space="preserve"><value>End dead zone</value></data>
+  <data name="AxisCurves_DeadzoneLow" xml:space="preserve"><value>Start dead zone</value></data>
+  <data name="AxisCurves_DefaultCurveName" xml:space="preserve"><value>My curve {0}</value></data>
+  <data name="AxisCurves_DeletePreset" xml:space="preserve"><value>Delete the selected saved curve</value></data>
+  <data name="AxisCurves_Device" xml:space="preserve"><value>Device</value></data>
+  <data name="AxisCurves_Enabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="AxisCurves_Intro" xml:space="preserve"><value>Pedals from any game controller (a wheel base analog input, an Arduino or STM32 pedal box, ...) are read here, shaped with a curve and sent to the game through the vJoy virtual joystick. In the game, bind the vJoy axes instead of the original pedal axes.</value></data>
+  <data name="AxisCurves_Invert" xml:space="preserve"><value>Invert</value></data>
+  <data name="AxisCurves_NoDevice" xml:space="preserve"><value>- choose a device -</value></data>
+  <data name="AxisCurves_OutputAxis" xml:space="preserve"><value>vJoy axis</value></data>
+  <data name="AxisCurves_Output_Busy" xml:space="preserve"><value>vJoy device {0} is used by another program.</value></data>
+  <data name="AxisCurves_Output_DriverMissing" xml:space="preserve"><value>vJoy driver not found. Install vJoy 2.1.9.1 and restart this app.</value></data>
+  <data name="AxisCurves_Output_Failed" xml:space="preserve"><value>Could not start the vJoy output.</value></data>
+  <data name="AxisCurves_Output_NotConfigured" xml:space="preserve"><value>vJoy device {0} is not configured. Enable it in the vJoy configuration tool with the axes you need.</value></data>
+  <data name="AxisCurves_Output_Off" xml:space="preserve"><value>Output is off</value></data>
+  <data name="AxisCurves_Output_On" xml:space="preserve"><value>Sending to vJoy device {0}</value></data>
+  <data name="AxisCurves_Preset_linear" xml:space="preserve"><value>Linear</value></data>
+  <data name="AxisCurves_Preset_progressive" xml:space="preserve"><value>Progressive</value></data>
+  <data name="AxisCurves_Preset_scurve" xml:space="preserve"><value>S-curve</value></data>
+  <data name="AxisCurves_Preset_sharp" xml:space="preserve"><value>Sharp</value></data>
+  <data name="AxisCurves_Preset_soft" xml:space="preserve"><value>Soft</value></data>
+  <data name="AxisCurves_Preset_threshold" xml:space="preserve"><value>Strong start</value></data>
+  <data name="AxisCurves_Pressed" xml:space="preserve"><value>Pressed</value></data>
+  <data name="AxisCurves_Raw" xml:space="preserve"><value>Raw</value></data>
+  <data name="AxisCurves_Released" xml:space="preserve"><value>Released</value></data>
+  <data name="AxisCurves_ResetCurve" xml:space="preserve"><value>Reset curve</value></data>
+  <data name="AxisCurves_SavePreset" xml:space="preserve"><value>Save</value></data>
+  <data name="AxisCurves_SavedCurves" xml:space="preserve"><value>My curves</value></data>
+  <data name="AxisCurves_SetPressed" xml:space="preserve"><value>Set pressed</value></data>
+  <data name="AxisCurves_SetReleased" xml:space="preserve"><value>Set released</value></data>
+  <data name="AxisCurves_StartOutput" xml:space="preserve"><value>Start output</value></data>
+  <data name="AxisCurves_Status_Active" xml:space="preserve"><value>Receiving</value></data>
+  <data name="AxisCurves_Status_AxisMissing" xml:space="preserve"><value>The device does not report this axis</value></data>
+  <data name="AxisCurves_Status_DeviceMissing" xml:space="preserve"><value>Device not connected</value></data>
+  <data name="AxisCurves_Status_Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="AxisCurves_Status_NoSource" xml:space="preserve"><value>Choose a device and an axis</value></data>
+  <data name="AxisCurves_Status_Stopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="AxisCurves_StopOutput" xml:space="preserve"><value>Stop output</value></data>
+  <data name="AxisCurves_Throttle" xml:space="preserve"><value>THROTTLE</value></data>
+  <data name="AxisCurves_VJoyDevice" xml:space="preserve"><value>vJoy device</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Dialog_AxisCurve_NameInvalid" xml:space="preserve"><value>Enter a name of up to 40 characters.</value></data>
+  <data name="Dialog_AxisCurve_NameLabel" xml:space="preserve"><value>Curve name</value></data>
+  <data name="Dialog_AxisCurve_NameTitle" xml:space="preserve"><value>Save curve</value></data>
+  <data name="Dialog_AxisCurve_SaveAction" xml:space="preserve"><value>Save</value></data>
+  <data name="Shell_Language" xml:space="preserve"><value>Language</value></data>
+</root>

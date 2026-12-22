@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AxisCurves.Core/AxisCurves.Core.csproj" />
+    <Project Path="src/AxisCurves.Devices/AxisCurves.Devices.csproj" />
+    <Project Path="src/PedalCurves.App/PedalCurves.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AxisCurves.Core.Tests/AxisCurves.Core.Tests.csproj" />
+    <Project Path="tests/PedalCurves.App.Tests/PedalCurves.App.Tests.csproj" />
+  </Folder>
+</Solution>

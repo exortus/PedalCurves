@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" />
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AxisCurves_AutoStart" xml:space="preserve"><value>Включать вывод при запуске приложения</value></data>
+  <data name="AxisCurves_Axis" xml:space="preserve"><value>Ось</value></data>
+  <data name="AxisCurves_Brake" xml:space="preserve"><value>ТОРМОЗ</value></data>
+  <data name="AxisCurves_DeadzoneHigh" xml:space="preserve"><value>Мёртвая зона в конце</value></data>
+  <data name="AxisCurves_DeadzoneLow" xml:space="preserve"><value>Мёртвая зона в начале</value></data>
+  <data name="AxisCurves_DefaultCurveName" xml:space="preserve"><value>Моя кривая {0}</value></data>
+  <data name="AxisCurves_DeletePreset" xml:space="preserve"><value>Удалить выбранную сохранённую кривую</value></data>
+  <data name="AxisCurves_Device" xml:space="preserve"><value>Устройство</value></data>
+  <data name="AxisCurves_Enabled" xml:space="preserve"><value>Включено</value></data>
+  <data name="AxisCurves_Intro" xml:space="preserve"><value>Педали с любого игрового контроллера (аналоговый вход рулевой базы, педальный блок на Arduino или STM32 и т. п.) читаются здесь, обрабатываются кривой и передаются в игру через виртуальный джойстик vJoy. В игре назначьте оси vJoy вместо исходных осей педалей.</value></data>
+  <data name="AxisCurves_Invert" xml:space="preserve"><value>Инвертировать</value></data>
+  <data name="AxisCurves_NoDevice" xml:space="preserve"><value>- выберите устройство -</value></data>
+  <data name="AxisCurves_OutputAxis" xml:space="preserve"><value>Ось vJoy</value></data>
+  <data name="AxisCurves_Output_Busy" xml:space="preserve"><value>Устройство vJoy {0} занято другой программой.</value></data>
+  <data name="AxisCurves_Output_DriverMissing" xml:space="preserve"><value>Драйвер vJoy не найден. Установите vJoy 2.1.9.1 и перезапустите приложение.</value></data>
+  <data name="AxisCurves_Output_Failed" xml:space="preserve"><value>Не удалось запустить вывод на vJoy.</value></data>
+  <data name="AxisCurves_Output_NotConfigured" xml:space="preserve"><value>Устройство vJoy {0} не настроено. Включите его в программе настройки vJoy с нужными осями.</value></data>
+  <data name="AxisCurves_Output_Off" xml:space="preserve"><value>Вывод выключен</value></data>
+  <data name="AxisCurves_Output_On" xml:space="preserve"><value>Передача на устройство vJoy {0}</value></data>
+  <data name="AxisCurves_Preset_linear" xml:space="preserve"><value>Линейная</value></data>
+  <data name="AxisCurves_Preset_progressive" xml:space="preserve"><value>Прогрессивная</value></data>
+  <data name="AxisCurves_Preset_scurve" xml:space="preserve"><value>S-образная</value></data>
+  <data name="AxisCurves_Preset_sharp" xml:space="preserve"><value>Резкая</value></data>
+  <data name="AxisCurves_Preset_soft" xml:space="preserve"><value>Мягкая</value></data>
+  <data name="AxisCurves_Preset_threshold" xml:space="preserve"><value>Сильный старт</value></data>
+  <data name="AxisCurves_Pressed" xml:space="preserve"><value>Нажата</value></data>
+  <data name="AxisCurves_Raw" xml:space="preserve"><value>Сырое</value></data>
+  <data name="AxisCurves_Released" xml:space="preserve"><value>Отпущена</value></data>
+  <data name="AxisCurves_ResetCurve" xml:space="preserve"><value>Сбросить кривую</value></data>
+  <data name="AxisCurves_SavePreset" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="AxisCurves_SavedCurves" xml:space="preserve"><value>Мои кривые</value></data>
+  <data name="AxisCurves_SetPressed" xml:space="preserve"><value>Задать «нажата»</value></data>
+  <data name="AxisCurves_SetReleased" xml:space="preserve"><value>Задать «отпущена»</value></data>
+  <data name="AxisCurves_StartOutput" xml:space="preserve"><value>Включить вывод</value></data>
+  <data name="AxisCurves_Status_Active" xml:space="preserve"><value>Сигнал есть</value></data>
+  <data name="AxisCurves_Status_AxisMissing" xml:space="preserve"><value>Устройство не передаёт эту ось</value></data>
+  <data name="AxisCurves_Status_DeviceMissing" xml:space="preserve"><value>Устройство не подключено</value></data>
+  <data name="AxisCurves_Status_Disabled" xml:space="preserve"><value>Отключено</value></data>
+  <data name="AxisCurves_Status_NoSource" xml:space="preserve"><value>Выберите устройство и ось</value></data>
+  <data name="AxisCurves_Status_Stopped" xml:space="preserve"><value>Остановлено</value></data>
+  <data name="AxisCurves_StopOutput" xml:space="preserve"><value>Выключить вывод</value></data>
+  <data name="AxisCurves_Throttle" xml:space="preserve"><value>ГАЗ</value></data>
+  <data name="AxisCurves_VJoyDevice" xml:space="preserve"><value>Устройство vJoy</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Dialog_AxisCurve_NameInvalid" xml:space="preserve"><value>Введите название не длиннее 40 символов.</value></data>
+  <data name="Dialog_AxisCurve_NameLabel" xml:space="preserve"><value>Название кривой</value></data>
+  <data name="Dialog_AxisCurve_NameTitle" xml:space="preserve"><value>Сохранение кривой</value></data>
+  <data name="Dialog_AxisCurve_SaveAction" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Shell_Language" xml:space="preserve"><value>Язык</value></data>
+</root>
